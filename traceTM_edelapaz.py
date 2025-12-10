@@ -1,22 +1,11 @@
 #!/usr/bin/env python3
-"""
-traceTM_<team>.py
-
-Program 1: Trace NTM behavior with breadth-first exploration.
-
-Usage:
-    python traceTM_solo.py machine.csv input_string \
-        --max_depth 200 --max_steps 100000
-
-If you omit the flags, defaults are used.
-"""
 
 import csv
 import argparse
 from typing import Dict, List, Tuple, Optional, Any
 
 
-BLANK = "_"  # underscore represents blank as in the handout
+BLANK = "_" 
 
 
 class Config:
@@ -40,7 +29,6 @@ class Config:
         return Config(self.left, self.head, self.right, self.state)
 
     def tuple_view(self) -> Tuple[str, str, str, str]:
-        """Return (left, state, head, right) for printing."""
         return self.left, self.state, self.head, self.right
 
 
